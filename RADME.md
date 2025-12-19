@@ -4,6 +4,7 @@ An intelligent AI-powered web application that analyzes images and generates mea
 The app allows users to upload images and ask questions about them, making image understanding interactive and easy.
 
 ---
+<img width="1919" height="1079" alt="Screenshot 2025-12-18 091457" src="https://github.com/user-attachments/assets/1e87efed-4e33-4335-8c7f-5709bb7a2f4c" />
 
 ## 🚀 Project Overview
 
